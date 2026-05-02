@@ -1,0 +1,21 @@
+# env
+.env
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+
+# venv
+venv/
+.venv/
+
+# logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# docker
+docker-compose.override.yml
