@@ -1,21 +1,37 @@
-# env
-.env
-!.env.example
-
-# python
+# Python
 __pycache__/
-*.pyc
-
-# venv
-venv/
+*.py[cod]
+*.egg-info/
 .venv/
+venv/
+dist/
+build/
+*.egg
 
-# logs
+# Env
+.env
+*.env.local
+
+# Node
+node_modules/
+.next/
+dist/
+
+# Docker
 *.log
+
+# GCP credentials — NEVER commit these
+*.json
+gcp-key*.json
+service-account*.json
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate
+infra/terraform/*.tfstate.backup
+infra/terraform/.terraform.lock.hcl
 
 # IDE
 .vscode/
 .idea/
-
-# docker
-docker-compose.override.yml
+*.swp
